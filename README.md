@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PrivacyGuard (core build)
 Needs Python 3.10+, MySQL 8, Node (frontend tooling only) and Tesseract with English data.
 
@@ -26,3 +27,6 @@ Redaction covers TXT, DOCX and text PDFs. Check output by eye: text inside pictu
 ## Not built yet
 Profile and account deletion, PDF report, dashboard cards and chart, full landing page and sidebar,
 redaction preview, image/scanned-PDF redaction, date and risk filters, pagination, staged progress, automated tests.
+=======
+# git-update
+>>>>>>> 5bb40251982dcb1f28d0937ee6970cec8d642b21
